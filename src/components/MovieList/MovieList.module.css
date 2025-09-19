@@ -1,0 +1,38 @@
+.movieList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  padding: 20px;
+  list-style: none;
+}
+
+.movieTitle {
+  margin-top: 10px;
+  overflow: hidden;
+  display: -webkit-box;
+  color: red;
+  text-align: center;
+  font-weight: 700;
+  -webkit-box-orient: vertical;
+}
+
+.moviePoster {
+  width: 300px;
+  height: auto;
+  border-radius: 10px;
+}
+
+.movieItem {
+  cursor: pointer;
+}
+
+.movieItem a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.movieItem:hover {
+  transform: scale(1.05);
+  transition: transform 0.3s ease-in;
+}

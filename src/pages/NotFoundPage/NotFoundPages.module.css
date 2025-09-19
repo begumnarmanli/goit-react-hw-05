@@ -1,0 +1,15 @@
+.notFoundContainer {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.notFoundTitle {
+  font-size: 48px;
+  color: black;
+  margin-bottom: 20px;
+}
+
+.notFoundMessage {
+  font-size: 20px;
+  color: black;
+}

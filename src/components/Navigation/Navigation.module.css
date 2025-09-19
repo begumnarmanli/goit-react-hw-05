@@ -1,0 +1,21 @@
+.navigation {
+  display: flex;
+  justify-content: center;
+  gap: 100px;
+  align-items: center;
+}
+
+.link {
+  text-decoration: none;
+  color: black;
+  font-size: 20px;
+}
+
+.link:hover {
+  color: white;
+}
+
+.activeLink {
+  color: white;
+  font-weight: bold;
+}

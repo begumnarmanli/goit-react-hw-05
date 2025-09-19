@@ -1,0 +1,70 @@
+.details {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+.detailsContainer {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.moviePoster {
+  width: 300px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.moviePoster:hover {
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+.detailsWrapper {
+  flex: 1;
+  min-width: 300px;
+  margin-left: 30px;
+}
+
+.movieTitle {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.detailsText {
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+
+.additionalInfo {
+  margin-top: 30px;
+  border-top: 2px solid #0e0d0d;
+  padding-top: 20px;
+}
+
+.additionalInfo h2 {
+  margin-bottom: 15px;
+  font-size: 1.5rem;
+}
+
+.additionalInfoList {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  gap: 15px;
+}
+
+.additionalInfoText {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+  transition: color 0.2s ease-in-out;
+}
+
+.additionalInfoText:hover {
+  color: red;
+}

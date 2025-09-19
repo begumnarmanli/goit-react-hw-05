@@ -1,0 +1,25 @@
+.castList {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 15px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.castItem {
+  text-align: center;
+}
+
+.castImage {
+  width: 100%;
+  max-width: 120px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+.castName {
+  font-weight: bold;
+  font-size: 14px;
+  margin: 0;
+}

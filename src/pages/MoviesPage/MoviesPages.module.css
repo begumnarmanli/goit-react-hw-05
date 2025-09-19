@@ -1,0 +1,11 @@
+.container {
+  padding: 20px;
+}
+
+.loading {
+  color: orange;
+}
+
+.error {
+  color: red;
+}

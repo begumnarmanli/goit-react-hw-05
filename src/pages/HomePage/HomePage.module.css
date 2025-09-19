@@ -1,0 +1,29 @@
+.title {
+  justify-content: center;
+  display: flex;
+  margin: 20px 0;
+  color: black;
+}
+
+.movieList {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  justify-content: center;
+  gap: 20px;
+}
+
+.movieItem {
+  margin: 10px;
+}
+
+.movieImage {
+  cursor: pointer;
+  width: 200px;
+  border-radius: 8px;
+  transition: transform 0.2s;
+}
+
+.movieImage:hover {
+  transform: scale(1.05);
+}
